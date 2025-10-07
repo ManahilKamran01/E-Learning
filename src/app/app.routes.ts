@@ -28,6 +28,7 @@ export const routes: Routes = [
     children: [
       { path: 'login', component: LoginComponent },
       { path: 'studentsignup', component: StudentSignupComponent },
+      { path: 'adminsignup', component: AdminSignupComponent }, 
     ],
   },
 
